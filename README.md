@@ -1,6 +1,6 @@
-# BG1 Save Bridge
+# Baldur’s Gate Classic to Enhanced Edition save converter for Mac
 
-A Mac-only app for converting Windows Baldur’s Gate Classic single-player saves to the main Baldur’s Gate: Enhanced Edition campaign on macOS. The app reads one original save slot and one reference save slot, then creates a new BG:EE slot.
+BG1 Save Bridge imports original Windows Baldur’s Gate 1 (BG1 Classic) saves into Baldur’s Gate: Enhanced Edition (BG:EE) on macOS. Continue your single-player campaign with your party, inventory, journal, and explored areas. The app uses your original save folder and one fresh BG:EE save as a reference, then creates a new save slot.
 
 ## Download the Mac beta
 
@@ -11,7 +11,7 @@ Download **BG1 Save Bridge for macOS** from [the beta release](https://github.co
 
 This beta is ad hoc signed and has no Apple notarization. macOS may ask you to approve the first launch in **System Settings → Privacy & Security**. [Apple’s instructions for opening a downloaded app](https://support.apple.com/en-us/102445)
 
-## Convert a save
+## Import your Classic save into BG:EE
 
 1. **Copy your Classic save to your Mac.** In your Windows Classic game’s `save` folder, find the numbered slot you want to resume, such as `000000001-Quick-Save`. Copy that entire slot folder. Keep `BALDUR.GAM`, `BALDUR.SAV`, `WORLDMAP.WMP`, and the bitmap files together.
 2. **Choose your Windows Classic save.** Open BG1 Save Bridge, click **Choose** on the first row, and select the numbered folder you copied. The app reads the files and tells you whether the folder is a supported Classic save.
